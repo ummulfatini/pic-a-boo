@@ -120,7 +120,7 @@ export default function Admin() {
               Open guest page
             </Link>
             <Link
-              href={`/e/${created.eventId}/gallery`}
+              href={`/admin/${created.eventId}`}
               className="text-center text-indigo-600 underline"
             >
               View photos (admin)

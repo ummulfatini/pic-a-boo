@@ -11,7 +11,7 @@ type Photo = {
   url: string;
 };
 
-export default function EventGallery() {
+export default function EventPhotos() {
   const { eventId } = useParams<{ eventId: string }>();
   const [passcode, setPasscode] = useState("");
   const [photos, setPhotos] = useState<Photo[] | null>(null);
@@ -67,7 +67,7 @@ export default function EventGallery() {
   return (
     <main className="mx-auto max-w-4xl px-6 py-12">
       <div className="flex items-center justify-between">
-        <h1 className="text-2xl font-bold">Gallery ({photos.length})</h1>
+        <h1 className="text-2xl font-bold">Photos ({photos.length})</h1>
         <Link href="/admin" className="text-sm text-indigo-600 underline">
           Admin
         </Link>
